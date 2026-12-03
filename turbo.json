@@ -1,0 +1,14 @@
+{
+	"$schema": "https://turborepo.dev/schema.json",
+	"ui": "tui",
+	"tasks": {
+		"//#fmt": {},
+		"//#fmt:fix": {
+			"cache": false
+		},
+		"//#lint": {},
+		"//#lint:fix": {
+			"cache": false
+		}
+	}
+}
