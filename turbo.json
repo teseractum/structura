@@ -9,6 +9,14 @@
 		"//#lint": {},
 		"//#lint:fix": {
 			"cache": false
+		},
+		"build": {
+			"dependsOn": ["^build"],
+			"outputs": ["dist/**", "!dist/**/*.test.*", "!dist/**/*.spec.*"]
+		},
+		"dev": {
+			"persistent": true,
+			"cache": false
 		}
 	}
 }

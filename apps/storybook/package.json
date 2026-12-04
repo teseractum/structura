@@ -1,0 +1,41 @@
+{
+	"name": "@repo/storybook",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*",
+		"#storybook/*": "./.storybook/*"
+	},
+	"scripts": {
+		"prepare": "svelte-kit sync",
+		"dev": "storybook dev -p 6006",
+		"build": "storybook build",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"dependencies": {
+		"@sveltejs/adapter-auto": "^9.0.0",
+		"@teseractum/structura": "workspace:*"
+	},
+	"devDependencies": {
+		"@chromatic-com/storybook": "latest",
+		"@storybook/addon-a11y": "^11.0.2",
+		"@storybook/addon-docs": "^11.0.2",
+		"@storybook/addon-vitest": "^11.0.2",
+		"@storybook/sveltekit": "^11.0.2",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@types/node": "^24.19.4",
+		"@vitest/browser-playwright": "latest",
+		"@vitest/coverage-v8": "latest",
+		"playwright": "latest",
+		"storybook": "^11.0.2",
+		"svelte": "^5.60.1",
+		"svelte-check": "^4.7.9",
+		"typescript": "^6.0.3",
+		"vite": "^8.4.1",
+		"vitest": "latest"
+	}
+}
