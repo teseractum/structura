@@ -15,6 +15,7 @@
 			"outputs": ["dist/**", "!dist/**/*.test.*", "!dist/**/*.spec.*"]
 		},
 		"dev": {
+			"with": ["@teseractum/structura#dev"],
 			"persistent": true,
 			"cache": false
 		}

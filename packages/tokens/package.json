@@ -1,0 +1,27 @@
+{
+	"name": "@teseractum/structura-tokens",
+	"version": "0.0.0",
+	"description": "Design tokens for Structura",
+	"keywords": [
+		"structura",
+		"teseractum",
+		"tokens"
+	],
+	"license": "MIT",
+	"author": {
+		"name": "Cesar Fernando IG",
+		"email": "cesarfernandoig@teseractum.com",
+		"url": "https://github.com/CesarFernandoIG"
+	},
+	"type": "module",
+	"exports": {
+		"./index.css": "./dist/css/tokens.css"
+	},
+	"scripts": {
+		"build": "style-dictionary clean && style-dictionary build && publint"
+	},
+	"devDependencies": {
+		"publint": "^0.3.25",
+		"style-dictionary": "^5.8.0"
+	}
+}

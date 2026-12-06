@@ -29,12 +29,17 @@
 		".": {
 			"types": "./dist/index.d.ts",
 			"svelte": "./dist/index.js"
-		}
+		},
+		"./styles.css": "./dist/styles/main.css"
 	},
 	"scripts": {
 		"build": "svelte-package && publint",
+		"dev": "svelte-package --watch",
 		"check": "svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"dependencies": {
+		"@teseractum/fonts": "workspace:*"
 	},
 	"devDependencies": {
 		"@sveltejs/package": "^3.0.3",

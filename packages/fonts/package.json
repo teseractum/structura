@@ -1,0 +1,26 @@
+{
+	"name": "@teseractum/fonts",
+	"version": "1.0.0",
+	"description": "Official fonts for Teseractum",
+	"keywords": [
+		"fonts",
+		"structura",
+		"teseractum"
+	],
+	"files": [
+		"src"
+	],
+	"type": "module",
+	"sideEffects": [
+		"**/*.css"
+	],
+	"exports": {
+		"./index.css": "./src/styles/fonts.css"
+	},
+	"scripts": {
+		"build": "publint"
+	},
+	"devDependencies": {
+		"publint": "^0.3.25"
+	}
+}
