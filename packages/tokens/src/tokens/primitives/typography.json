@@ -1,0 +1,98 @@
+{
+	"font": {
+		"family": {
+			"$type": "fontFamily",
+			"primary": {
+				"$value": ["Lexend", "system-ui", "sans-serif"]
+			},
+			"secondary": {},
+			"monospace": {}
+		},
+		"size": {
+			"$type": "dimension",
+			"xs": {
+				"$value": {
+					"value": "0.75",
+					"unit": "rem"
+				}
+			},
+			"sm": {
+				"$value": {
+					"value": "0.875",
+					"unit": "rem"
+				}
+			},
+			"md": {
+				"$value": {
+					"value": "1",
+					"unit": "rem"
+				}
+			},
+			"lg": {
+				"$value": {
+					"value": "1.125",
+					"unit": "rem"
+				}
+			},
+			"xl": {
+				"$value": {
+					"value": "1.25",
+					"unit": "rem"
+				}
+			},
+			"2xl": {
+				"$value": {
+					"value": "1.5",
+					"unit": "rem"
+				}
+			},
+			"3xl": {
+				"$value": {
+					"value": "2",
+					"unit": "rem"
+				}
+			},
+			"4xl": {
+				"$value": {
+					"value": "2.5",
+					"unit": "rem"
+				}
+			},
+			"5xl": {
+				"$value": {
+					"value": "3",
+					"unit": "rem"
+				}
+			}
+		},
+		"weight": {
+			"$type": "fontWeight",
+			"thin": {
+				"$value": 100
+			},
+			"regular": {
+				"$value": 400
+			},
+			"bold": {
+				"$value": 700
+			},
+			"black": {
+				"$value": 900
+			}
+		}
+	},
+	"line": {
+		"height": {
+			"$type": "number",
+			"sm": {
+				"$value": 1.25
+			},
+			"md": {
+				"$value": 1.5
+			},
+			"lg": {
+				"$value": 1.75
+			}
+		}
+	}
+}

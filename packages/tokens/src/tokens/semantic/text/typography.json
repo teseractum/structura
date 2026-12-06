@@ -1,0 +1,113 @@
+{
+	"text": {
+		"$type": "typography",
+		"display": {
+			"lg": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.5xl}",
+					"fontWeight": "{font.weight.black}"
+				}
+			}
+		},
+		"heading": {
+			"1": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.3xl}",
+					"fontWeight": "{font.weight.black}"
+				}
+			},
+			"2": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.2xl}",
+					"fontWeight": "{font.weight.black}"
+				}
+			},
+			"3": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.xl}",
+					"fontWeight": "{font.weight.black}"
+				}
+			},
+			"4": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.lg}",
+					"fontWeight": "{font.weight.black}"
+				}
+			},
+			"5": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.md}",
+					"fontWeight": "{font.weight.black}"
+				}
+			},
+			"6": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.md}",
+					"fontWeight": "{font.weight.bold}"
+				}
+			}
+		},
+		"body": {
+			"sm": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.sm}",
+					"fontWeight": "{font.weight.regular}"
+				}
+			},
+			"md": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.md}",
+					"fontWeight": "{font.weight.regular}"
+				}
+			},
+			"lg": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.lg}",
+					"fontWeight": "{font.weight.regular}"
+				}
+			}
+		},
+		"label": {
+			"sm": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.sm}",
+					"fontWeight": "{font.weight.bold}"
+				}
+			},
+			"md": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.md}",
+					"fontWeight": "{font.weight.bold}"
+				}
+			}
+		},
+		"caption": {
+			"sm": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.sm}",
+					"fontWeight": "{font.weight.thin}"
+				}
+			},
+			"md": {
+				"$value": {
+					"fontFamily": "{font.family.primary}",
+					"fontSize": "{font.size.md}",
+					"fontWeight": "{font.weight.thin}"
+				}
+			}
+		}
+	}
+}

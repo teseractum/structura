@@ -1,5 +1,10 @@
 @import "@teseractum/fonts/index.css";
+@import "@teseractum/structura-tokens/index.css";
 
-* {
-	font-family: "Lexend", sans-serif;
+:root {
+	font-family: var(--font-family-primary);
+}
+
+body {
+	font-family: inherit;
 }

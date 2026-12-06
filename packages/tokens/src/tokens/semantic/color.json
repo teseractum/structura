@@ -1,0 +1,14 @@
+{
+	"$type": "color",
+	"color": {
+		"success": {
+			"$value": "{color.green.500}"
+		},
+		"danger": {
+			"$value": "{color.red.500}"
+		},
+		"warning": {
+			"$value": "{color.yellow.500}"
+		}
+	}
+}

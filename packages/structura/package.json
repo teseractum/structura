@@ -39,7 +39,8 @@
 		"check:watch": "svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"dependencies": {
-		"@teseractum/fonts": "workspace:*"
+		"@teseractum/fonts": "workspace:*",
+		"@teseractum/structura-tokens": "workspace:*"
 	},
 	"devDependencies": {
 		"@sveltejs/package": "^3.0.3",

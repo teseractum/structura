@@ -1,0 +1,37 @@
+{
+	"text": {
+		"color": {
+			"$type": "color",
+			"primary": {
+				"$value": "{color.neutral.1000}",
+				"$valueDark": "{color.neutral.0}"
+			},
+			"secondary": {
+				"$value": "{color.neutral.900}",
+				"$valueDark": "{color.neutral.100}"
+			},
+			"tertiary": {
+				"$value": "{color.neutral.800}",
+				"$valueDark": "{color.neutral.200}"
+			},
+			"disabled": {
+				"$value": "{color.neutral.700}",
+				"$valueDark": "{color.neutral.300}"
+			},
+			"inverse": {
+				"$value": "{color.neutral.0}",
+				"$valueDark": "{color.neutral.1000}"
+			},
+			"link": {},
+			"success": {
+				"$value": "{color.success}"
+			},
+			"danger": {
+				"$value": "{color.danger}"
+			},
+			"warning": {
+				"$value": "{color.warning}"
+			}
+		}
+	}
+}

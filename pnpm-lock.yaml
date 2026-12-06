@@ -301,6 +301,9 @@ importers:
       '@teseractum/fonts':
         specifier: workspace:*
         version: link:../fonts
+      '@teseractum/structura-tokens':
+        specifier: workspace:*
+        version: link:../tokens
     devDependencies:
       '@sveltejs/package':
         specifier: ^3.0.3
